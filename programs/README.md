@@ -1,6 +1,6 @@
 # The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one: program and output
 
-Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 
 The program checks the enumeration of Lemma 5.8 (with Table 1), Proposition 5.14 for 4 ≤ n ≤ 6, and the examples. Numbering
 as in the paper.

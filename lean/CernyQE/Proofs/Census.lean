@@ -1,9 +1,14 @@
+module
+
 /-
 CernyQE/Proofs/Census.lean — the finite facts of Section 5.4 on configurations, checked by kernel computation.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Binary
-import Mathlib
+public import CernyQE.Defs.Binary
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

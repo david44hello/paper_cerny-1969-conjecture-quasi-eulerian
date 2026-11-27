@@ -1,14 +1,19 @@
+module
+
 /-
 CernyQE/Defs/Witness.lean — quantities of a witness: z and y of Section 4, the matrix Z, the vector y and the
 stationary vector of Lemma 5.5, and the quotient automaton of Proposition 5.6.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.31 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.01 - 20261105 — first.
 Paper = the paper's frozen text; a pointer "tex:N" is line N of its main source file (AUDIT_NOTES.md names the version and its SHA-256).
 The objects are defined from raw data (a set `E` and weights `p`), so that they can be used with the weights
 `(1/2, 1/2)` of Lemma 5.7 as well as with the weights of a witness.
 -/
-import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Automaton
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

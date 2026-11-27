@@ -1,8 +1,13 @@
+module
+
 /-
 CernyQE/Proofs/LinAlg.lean — linear-algebra lemmas for the proofs of Lemmas 2.2, 2.4 and 5.5.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

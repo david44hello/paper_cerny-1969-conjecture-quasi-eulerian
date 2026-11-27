@@ -1,12 +1,17 @@
+module
+
 /-
 CernyQE/Defs/Tier.lean — the row vectors and subspaces of the proof of the tier lemma (Lemma 2.4) and of Remark 2.5.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.31 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.01 - 20261105 — first.
 Paper = the paper's frozen text; a pointer "tex:N" is line N of its main source file (AUDIT_NOTES.md names the version and its SHA-256).
 Row vectors are functions `Q → ℝ`; `αᵀ M` is `Matrix.vecMul α M`.
 -/
-import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Automaton
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

@@ -1,9 +1,14 @@
+module
+
 /-
 CernyQE/Proofs/Rows2.lean — the rows of Section 2 (and the row of the 0/1 count in the proof of Lemma 2.4), with the
 exact binders and types of Paper/Statements.lean, each proved from the proof modules.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Proofs.Sec2
+public import CernyQE.Proofs.Sec2
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

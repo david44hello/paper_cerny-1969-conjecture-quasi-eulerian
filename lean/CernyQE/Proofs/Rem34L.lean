@@ -1,9 +1,14 @@
+module
+
 /-
 Proofs/Rem34L.lean — Remark 3.4: the least common multiple of the denominators of α/α(Q) for an integer t.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.01 - 20261105 — first.
 -/
-import Mathlib
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

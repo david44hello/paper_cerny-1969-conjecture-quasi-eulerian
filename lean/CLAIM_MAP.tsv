@@ -1,5 +1,5 @@
 # CLAIM_MAP — every printed claim of "The Cerny (1969) conjecture holds for quasi-Eulerian automata of degree one", version 4.40.
-# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 # version 0.61 - 20261118 — final text, Tables 2 and 3, and the proofs of Lemma 5.8, Proposition 5.12 and Corollary 5.15.
 # SHA-256 cebb6529b11a9c3573814b7b276cf2aa3d445e19376d33c055138ea66a29dbfc  quasi_eulerian_cerny_4.40_fd11aad2.tex
 # SHA-256 3fbbf99e090bf0e77ed8451cc2109f2355049a18b149250f1d076dbf6af5aa0b  tab_configs_float.tex

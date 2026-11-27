@@ -1,9 +1,14 @@
+module
+
 /-
 CernyQE/Proofs/CernyLower.lean — the lower bound rt(C_n) ≥ (n-1)^2 for the Cerny automata.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
+public import Mathlib
+public import CernyQE.Defs.Automaton
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 /-!
 ### Proof idea

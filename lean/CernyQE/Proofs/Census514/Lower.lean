@@ -1,11 +1,16 @@
+module
+
 /-
 CernyQE/Proofs/Census514/Lower.lean — finite facts for Proposition 5.14: the automata that attain 8, 13, 19, and the
 integer classes up to renaming.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Binary
-import CernyQE.Proofs.ImageSearch
-import Mathlib
+public import CernyQE.Defs.Binary
+public import CernyQE.Proofs.ImageSearch
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 /-!
 For `n = 4, 5, 6` one automaton `tabAut n (lowTbl n)` with `E = {0, …, n-3}`, `s = 0`, `x₁ = n-2`, `x₂ = n-1`: the

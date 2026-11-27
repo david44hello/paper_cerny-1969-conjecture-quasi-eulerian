@@ -1,11 +1,16 @@
+module
+
 /-
 CernyQE/Proofs/Sec2.lean — proofs of the results of Section 2: Lemmas 2.1-2.4 and Remark 2.5.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Tier
-import CernyQE.Proofs.LinAlg
-import CernyQE.Proofs.Basic
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Tier
+public import CernyQE.Proofs.LinAlg
+public import CernyQE.Proofs.Basic
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 open Matrix
 

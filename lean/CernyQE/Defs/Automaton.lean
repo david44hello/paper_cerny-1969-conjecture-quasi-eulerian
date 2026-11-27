@@ -1,18 +1,25 @@
+module
+
 /-
 CernyQE/Defs/Automaton.lean — automata, words, preimages, reset words, the lengths rt, ext, esc and the cost, letter
 weights, weighted matrices, stationary vectors, closed sets, strong connectivity, and quasi-Eulerian witnesses.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.31 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.01 - 20261105 — first.
 Paper = the paper's frozen text; a pointer "tex:N" is line N of its main source file (AUDIT_NOTES.md names the version and its SHA-256).
 Lengths that may be infinite (rt, ext, esc, the cost) are values in `ℕ∞`: the least length of a word with the property,
 and `⊤` if no word has it (tex:236, tex:313).
 -/
-import Mathlib
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 
 open Finset
+
+instance (priority := high) instNeZero2 : NeZero 2 := ⟨by decide⟩
 
 /-- The least length of a word with property `P`, in `ℕ∞`; it is `⊤` (infinite) if no word has `P`. -/
 noncomputable def minLen {S : Type*} (P : List S → Prop) : ℕ∞ :=

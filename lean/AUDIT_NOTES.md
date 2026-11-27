@@ -3,7 +3,7 @@
 ## version 0.41 - 20261110 — eq_2_1: any real p (not only letter weights).
 ## version 0.31 - 20261110 — final read: (c) a nonempty state set (sec2_one_stationary_iff) and the positive c of the Method; (d) the full list.
 ## version 0.21 - 20261110 — two more rows stated more generally (d); Proposition 5.14's small cases named as a proof; (e) axioms.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 
 Text: the frozen version 4.40, quasi_eulerian_cerny_4.40_fd11aad2.tex (1022 lines; SHA-256 cebb6529b11a9c3573814b7b276cf2aa3d445e19376d33c055138ea66a29dbfc). Figure 3, the proof of Lemma 5.8 and Tables 2 and 3 are read from the separate files listed in CLAIM_MAP.tsv. Every printed claim is a row of
 CernyQE/Paper/Statements.lean; CLAIM_MAP.tsv maps every claim of the text to its row(s). No result is cited as an

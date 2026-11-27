@@ -1,19 +1,24 @@
+module
+
 /-
 CernyQE/Proofs/Props511.lean — Propositions 5.11 and 5.12: every non-aligned pattern is good, and the bounds on rt.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Binary
-import CernyQE.Proofs.Basic
-import CernyQE.Proofs.Sec2
-import CernyQE.Proofs.Rows2
-import CernyQE.Proofs.Stationary
-import CernyQE.Proofs.Thm31
-import CernyQE.Proofs.Sec51
-import CernyQE.Proofs.Census
-import CernyQE.Proofs.BinaryBase
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Binary
+public import CernyQE.Proofs.Basic
+public import CernyQE.Proofs.Sec2
+public import CernyQE.Proofs.Rows2
+public import CernyQE.Proofs.Stationary
+public import CernyQE.Proofs.Thm31
+public import CernyQE.Proofs.Sec51
+public import CernyQE.Proofs.Census
+public import CernyQE.Proofs.BinaryBase
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

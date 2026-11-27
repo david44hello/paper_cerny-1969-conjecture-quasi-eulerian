@@ -1,9 +1,14 @@
+module
+
 /-
 CernyQE/Proofs/Basic.lean — the least-length API and the in-text claims of Section 2 (words, preimages, the matrices
 M_w and M, stationary vectors, in-weights).
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Automaton
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 open Matrix
 

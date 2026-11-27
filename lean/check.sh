@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Checks the Lean proof: downloads Mathlib's prebuilt files, builds the proof, audits every claim, prints the result.
-# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 set -euo pipefail
 cd "$(dirname "$0")"
 # CHECK_SKIP_CACHE_GET=1 is only for a maintainers' test that links an already built Mathlib; it must never download.

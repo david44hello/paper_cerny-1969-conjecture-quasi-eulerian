@@ -1,10 +1,12 @@
+module
+
 /-
 CernyQE.lean — the library root: the definitions and every claim of the paper (Paper/Statements.lean), with proofs.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Tier
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Binary
-import CernyQE.Defs.Examples
-import CernyQE.Paper.Statements
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Tier
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Binary
+public import CernyQE.Defs.Examples
+public import CernyQE.Paper.Statements

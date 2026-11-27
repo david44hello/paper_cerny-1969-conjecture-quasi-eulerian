@@ -1,15 +1,20 @@
+module
+
 /-
 CernyQE/Proofs/Sec5x.lean — Remark 5.4, Theorem 5.1 (automata that are not strongly connected) and Proposition 5.6.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Proofs.Basic
-import CernyQE.Proofs.Rows2
-import CernyQE.Proofs.Sec51
-import CernyQE.Proofs.Stationary
-import CernyQE.Proofs.Thm31
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Proofs.Basic
+public import CernyQE.Proofs.Rows2
+public import CernyQE.Proofs.Sec51
+public import CernyQE.Proofs.Stationary
+public import CernyQE.Proofs.Thm31
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

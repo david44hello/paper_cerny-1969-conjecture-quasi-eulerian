@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4 for the Palomar registry: Lean 4 proof of "The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one".
+version: "v0.4"
+
+project:
+  name: "The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one"
+  description: >-
+    A complete deterministic automaton with n states is synchronizing if some
+    word maps all states to a single state; the least length of such a word is
+    its reset threshold rt(A). The Černý (1969) conjecture states that
+    rt(A) <= (n - 1)^2 for every synchronizing n-state automaton, attained by
+    the Černý automata C_n. An automaton is quasi-Eulerian of degree d
+    (Berlinkov, 2012, 2013) if there exist positive letter weights summing to
+    one, a set X of d exceptional states, and a state s outside X such that
+    every edge starting in X ends in X union {s} and every state outside
+    X union {s} receives total in-weight one.
+
+    This formalization proves the Černý (1969) conjecture for all synchronizing
+    quasi-Eulerian automata of degree one (Theorem 4.1: rt(A) <= (n - 1)^2 for
+    n >= 2), together with the sharpness statement that C_n is synchronizing,
+    quasi-Eulerian of degree one, and has rt(C_n) = (n - 1)^2. It proves the
+    more general stationary-vector theorem (Theorem 3.1): rt(A) <= (n - 1)^2
+    for every synchronizing n-state automaton (n >= 2) whose transition matrix,
+    weighted by some positive (possibly irrational) letter weights, admits a
+    positive stationary vector that is constant on all states except one,
+    improving Berlinkov's bound 2n(n - 1). For synchronizing quasi-Eulerian
+    automata of degree two, it proves rt(A) <= (n - 1)^2 whenever the automaton
+    is not strongly connected (Theorem 5.1, n >= 3), whenever the two
+    exceptional states form a block of a congruence (Proposition 5.6, with
+    rt(A) <= (n - 2)^2 + 1 in the strongly connected case), and, for strongly
+    connected binary automata, in 46 of the 49 edge configurations at the two
+    exceptional states up to renaming, covering every configuration of 12 of
+    the 14 stationary-vector classes (Theorem 5.9).
+
+    What remains open: the general Černý conjecture, the three excluded binary
+    degree-two configurations for n >= 13, strongly connected degree-two
+    automata over three or more letters outside the covered families, and
+    degree d >= 3. Every proved result depends only on Lean's three standard
+    axioms (propext, Classical.choice, Quot.sound), with no cited axioms and no
+    external computer checks.
+  authors:
+    - "Dave Goel"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Dave Goel"
+
+classification:
+  arxiv: ["cs.FL", "math.CO"]
+  msc2020: ["68Q45", "05C20", "60J10"]
+
+sources:
+  - title: "The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one"
+    authors:
+      - "Dave Goel"
+    id: "https://doi.org/10.5281/zenodo.23956693"
+    type: "paper"
+    location: "Zenodo v4.50 (https://doi.org/10.5281/zenodo.23956693; all versions https://doi.org/10.5281/zenodo.23609639); Hexagon (https://hexagonmath.org/2611.00635)"
+    relationship: "formalizes"
+    note: "Formalizes the results of version 4.50 of the paper (first version: October 24, 2026)."
+    author_endorsement: "participated"
+  - title: "Poznámka k homogénnym experimentom s konečnými automatmi"
+    authors:
+      - "J. Černý"
+    id: "Mat.-Fyz. Časopis Sloven. Akad. Vied 14(3) (1964), 208-216"
+    type: "paper"
+    location: "English translation: J. Autom. Lang. Comb. 24(2-4) (2019), 123-132"
+    relationship: "background"
+    note: "Introduces the Černý automata C_n with rt(C_n) = (n - 1)^2; proved directly in this project rather than assumed."
+  - title: "On directable automata"
+    authors:
+      - "J. Černý"
+      - "A. Pirická"
+      - "B. Rosenauerová"
+    id: "Kybernetika 7(4) (1971), 289-298"
+    type: "paper"
+    relationship: "background"
+    note: "First printed statement of the Černý (1969) conjecture."
+  - title: "Synchronizing automata on quasi Eulerian digraph"
+    authors:
+      - "M. V. Berlinkov"
+    id: "arXiv:1203.3402v1"
+    type: "paper"
+    location: "CIAA 2012, Lecture Notes in Comput. Sci. 7381, Springer (2012), 90-100"
+    relationship: "background"
+    note: "Introduces quasi-Eulerian automata and proves rt(A) <= 2n(n - 1) for a positive stationary vector constant off one state (Proposition 4)."
+  - title: "Synchronizing quasi-Eulerian and quasi-one-cluster automata"
+    authors:
+      - "M. V. Berlinkov"
+    id: "Internat. J. Found. Comput. Sci. 24(6) (2013), 729-745"
+    type: "paper"
+    relationship: "background"
+    note: "Proves rt(A) <= 2^d(n - d + 1)(n - 1) for strongly connected synchronizing quasi-Eulerian automata of degree d (Theorem 8)."
+  - title: "Synchronizing finite automata on Eulerian digraphs"
+    authors:
+      - "J. Kari"
+    id: "Theoret. Comput. Sci. 295(1-3) (2003), 223-232"
+    type: "paper"
+    relationship: "background"
+    note: "Proves rt(A) <= 1 + (n - 2)(n - 1) for Eulerian automata via the extension method."
+  - title: "The averaging trick and the Černý conjecture"
+    authors:
+      - "B. Steinberg"
+    id: "Internat. J. Found. Comput. Sci. 22(7) (2011), 1697-1706"
+    type: "paper"
+    relationship: "background"
+    note: "Extends Kari's bound to pseudo-Eulerian automata via positive letter weights."
+  - title: "Experiments with synchronizing automata"
+    authors:
+      - "A. Kisielewicz"
+      - "J. Kowalski"
+      - "M. Szykuła"
+    id: "arXiv:1607.04025"
+    type: "paper"
+    location: "CIAA 2016, Lecture Notes in Comput. Sci. 9705, Springer (2016), 176-188"
+    relationship: "background"
+    note: "Cited in the paper for 4 <= n <= 6 in Proposition 5.14 and for n <= 12 in the open cases; Lean proves the 4 <= n <= 6 cases directly in the kernel rather than assuming this computation."
+  - title: "List of results on the Černý conjecture and reset thresholds for synchronizing automata"
+    authors:
+      - "M. V. Volkov"
+    id: "arXiv:2508.15655v4"
+    type: "paper"
+    relationship: "background"
+    note: "Records quasi-Eulerian automata as item D3, where the Černý bound was open for degree one."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Compared by lake comparator (see alignment): the paper's headline results
+    Theorem 3.1 (stationary vector constant off one state), Theorem 4.1
+    (quasi-Eulerian of degree one, together with attainment by C_n), Theorem 5.1
+    (degree at most two, not strongly connected), Proposition 5.6 (degree-two
+    congruence block, both general and strongly connected bounds), and
+    Theorem 5.9 (binary strongly connected degree two, 46 of 49 configurations
+    covering 12 of 14 classes, with the configuration and class counts). All
+    167 statements of CernyQE/Paper/Statements.lean (covering every result of
+    version 4.50) are proved in the full library from propext,
+    Classical.choice, and Quot.sound alone, with no sorry and no cited axioms.
+    Not formalized in Lean: the three excluded binary degree-two configurations
+    for n >= 4 (known for n <= 12 only from the published computation of
+    Kisielewicz, Kowalski, and Szykuła, 2016, and open for n >= 13), strongly
+    connected degree-two automata over three or more letters outside the
+    covered families (open in the paper), and degree d >= 3 (open in the paper).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      tool_setup: "AI agents wrote and verified the Lean 4 formalization under the author's direction."
+  notes: "The paper's Acknowledgments state: This work was done overwhelmingly by AI models, steered by the author in a continuous critical dialogue, alternating between Anthropic's Claude and OpenAI's ChatGPT. The author takes full responsibility for the paper."
+
+fidelity:
+  divergences: >-
+    All compared theorem statements match the printed statements of version 4.50
+    with no added hypothesis. Conventions and proof-route differences: (1) Word
+    lengths (rt, ext, esc, cost) take values in N_infty (top when no word
+    exists), so rt(A) <= N holds only for synchronizing automata. (2) Quantities
+    undefined in the paper (y/(1 - z) at z = 1; (I - Z)^{-1} when I - Z is
+    singular) use Lean's default value 0; no theorem depends on these values
+    because the hypotheses exclude those cases. (3) Three proof routes differ
+    from the printed text: Lemma 5.5 avoids Perron-Frobenius via a maximal-entry
+    kernel argument and closed-support positivity; Theorem 3.1 for non-integer
+    t > 2 uses strong induction on a potential invariant (the paper's pairing
+    claim is also proved separately in the library); Proposition 5.14 for
+    4 <= n <= 6 is proved directly in Lean's kernel via decide rather than
+    citing Kisielewicz, Kowalski, and Szykuła (2016). (4) Černý's lower bound
+    rt(C_n) >= (n - 1)^2 (and hence rt(C_n) = (n - 1)^2) is proved directly in
+    Lean rather than cited.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Google Gemini"
+  notes: >-
+    An independent Google Gemini check matched the nine selected statements
+    and definitions to version 4.50 of the paper and verified the Lean proofs
+    on this release. All 167 declarations covering the paper passed a clean
+    build from empty, an axiom audit (three standard axioms only), and
+    52-module whole-library kernel replay across six export checkers; the
+    nine selected registry targets passed standard and paranoid lake
+    comparator checks (all six kernels, including nanoda).
+
+alignment:
+  namespace: "CernyQE"
+  statements:
+    - source: "Theorem 3.1"
+      lean: "CernyQE.thm_3_1"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Synchronizing automaton (n >= 2) with positive letter weights and a positive stationary vector constant off one state satisfies rt(A) <= (n - 1)^2."
+    - source: "Theorem 4.1 (upper bound)"
+      lean: "CernyQE.thm_4_1"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Every synchronizing quasi-Eulerian automaton of degree one with n >= 2 states satisfies rt(A) <= (n - 1)^2."
+    - source: "Theorem 4.1 (sharpness)"
+      lean: "CernyQE.thm_4_1_attained"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "For n >= 2, the Černý automaton C_n is synchronizing, quasi-Eulerian of degree one, and has rt(C_n) = (n - 1)^2."
+    - source: "Theorem 5.1"
+      lean: "CernyQE.thm_5_1"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Every synchronizing quasi-Eulerian automaton of degree at most two with n >= 3 states that is not strongly connected satisfies rt(A) <= (n - 1)^2."
+    - source: "Proposition 5.6 (general)"
+      lean: "CernyQE.prop_5_6"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Synchronizing quasi-Eulerian automaton of degree two whose two exceptional states form a block of a congruence satisfies rt(A) <= (n - 1)^2."
+    - source: "Proposition 5.6 (strongly connected)"
+      lean: "CernyQE.prop_5_6_sc"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "When strongly connected, the bound improves to rt(A) <= (n - 2)^2 + 1."
+    - source: "Theorem 5.9"
+      lean: "CernyQE.thm_5_9"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Binary strongly connected synchronizing automaton with a degree-two witness outside the three excluded configurations (up to renaming) satisfies rt(A) <= (n - 1)^2."
+    - source: "Theorem 5.9 (configuration count)"
+      lean: "CernyQE.count_46_of_49"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "46 of the 49 valid binary degree-two configurations up to renaming are covered by Theorem 5.9, and 3 are excluded."
+    - source: "Theorem 5.9 (class count)"
+      lean: "CernyQE.count_12_classes"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "The 3 excluded configurations lie in 2 classes, so all configurations of 12 of the 14 stationary-vector classes are covered."
+
+acknowledgements: "Lean 4 and Mathlib (v4.35.0)."

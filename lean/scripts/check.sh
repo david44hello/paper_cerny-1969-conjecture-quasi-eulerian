@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # check.sh — the full gate of the Lean project: token policy, shipped-text policy, build, and the claim audit.
-# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 # Version 0.40 (2026-11-05): this project (CernyQE paths); `opaque` is forbidden; in CernyQE/Cited/ (cited results of
 #   other papers) the word `axiom` alone is allowed, every other forbidden word still fails there.
 # Version 0.30 (2026-11-04): the audit's CLAIMS.json is read at the project root (the published layout).
@@ -37,8 +37,16 @@ not_shipped=(--glob '!.lake/**' --glob '!.git/**' --glob '!versions/**')
 scan_sources() {
     local source_dir=$1 status=0 failed=0
     [[ -d "$source_dir" ]] || { echo "ERROR: missing source directory: $source_dir" >&2; return 2; }
+    if [[ -f "$source_dir/RegistryChallenge.lean" ]]; then
+        local challenge="$source_dir/RegistryChallenge.lean"
+        if [[ $(grep -cE ' := by sorry$' "$challenge" || true) != 9 ]] ||
+           sed -E 's/ := by sorry$/ := by/' "$challenge" | rg -nw "$forbidden"; then
+            echo 'ERROR: unexpected registry challenge placeholder or forbidden construct.' >&2
+            failed=1
+        fi
+    fi
     (cd "$source_dir" && rg --hidden --no-ignore -n -w --glob '*.lean' "${not_shipped[@]}" --glob "!$statements" \
-        --glob "!$cited_dir/**" "$forbidden" .) || status=$?
+        --glob "!$cited_dir/**" --glob '!/RegistryChallenge.lean' "$forbidden" .) || status=$?
     if (( status == 0 )); then
         echo 'ERROR: proof hole or forbidden construct in a Lean file.' >&2
         failed=1

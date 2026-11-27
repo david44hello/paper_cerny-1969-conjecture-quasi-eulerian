@@ -1,11 +1,16 @@
+module
+
 /-
 CernyQE/Proofs/Examples2.lean — the claims on Example 3.6, the Cerny automaton's set K_0 and the 4-state example of Remark 4.3.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Examples
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Examples
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "CernyQE.thm_3_1",
+    "CernyQE.thm_4_1",
+    "CernyQE.thm_4_1_attained",
+    "CernyQE.thm_5_1",
+    "CernyQE.prop_5_6",
+    "CernyQE.prop_5_6_sc",
+    "CernyQE.thm_5_9",
+    "CernyQE.count_46_of_49",
+    "CernyQE.count_12_classes"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

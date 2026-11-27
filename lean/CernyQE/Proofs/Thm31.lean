@@ -1,12 +1,17 @@
+module
+
 /-
 CernyQE/Proofs/Thm31.lean — Theorem 3.1 with its cases and Proposition 3.3, the level counts, and extension processes.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Proofs.Basic
-import CernyQE.Proofs.Sec2
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Proofs.Basic
+public import CernyQE.Proofs.Sec2
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

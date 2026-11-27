@@ -1,8 +1,13 @@
+module
+
 /-
 The value ranges, sizes and costs of Table 3.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Proofs.Prop513
+public import CernyQE.Proofs.Prop513
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

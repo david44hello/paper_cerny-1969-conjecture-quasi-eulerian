@@ -1,22 +1,27 @@
+module
+
 /-
 CernyQE/Proofs/Census514.lean — Proposition 5.14 for 4 ≤ n ≤ 6: the renaming lemma, the joining theorem, the census.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Binary
-import CernyQE.Proofs.ImageSearch
-import CernyQE.Proofs.Census514.Lower
-import CernyQE.Proofs.Census514.N4
-import CernyQE.Proofs.Census514.N5_00
-import CernyQE.Proofs.Census514.N6_00
-import CernyQE.Proofs.Census514.N6_01
-import CernyQE.Proofs.Census514.N6_02
-import CernyQE.Proofs.Census514.N6_03
-import CernyQE.Proofs.Census514.N6_04
-import CernyQE.Proofs.Census514.N6_05
-import CernyQE.Proofs.Census514.N6_06
-import CernyQE.Proofs.Census514.N6_07
-import CernyQE.Proofs.Census514.N6_08
-import Mathlib
+public import CernyQE.Defs.Binary
+public import CernyQE.Proofs.ImageSearch
+public import CernyQE.Proofs.Census514.Lower
+public import CernyQE.Proofs.Census514.N4
+public import CernyQE.Proofs.Census514.N5_00
+public import CernyQE.Proofs.Census514.N6_00
+public import CernyQE.Proofs.Census514.N6_01
+public import CernyQE.Proofs.Census514.N6_02
+public import CernyQE.Proofs.Census514.N6_03
+public import CernyQE.Proofs.Census514.N6_04
+public import CernyQE.Proofs.Census514.N6_05
+public import CernyQE.Proofs.Census514.N6_06
+public import CernyQE.Proofs.Census514.N6_07
+public import CernyQE.Proofs.Census514.N6_08
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 /-!
 Let `A` be binary (letters `a ≠ b`) with a witness `W` of degree two, `X = {x₁, x₂}`.

@@ -1,7 +1,9 @@
+module
+
 /-
 CernyQE/Paper/Statements.lean — one Lean theorem ("row") per claim of the paper "The Cerny (1969) conjecture holds for
 quasi-Eulerian automata of degree one". SINGLE WRITER: one person.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.51 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.21 - 20261105 — + row fig3_c4_chain; Section 2 linked.
 ## version 0.01 - 20261105 — first: every row of CLAIM_MAP.tsv 0.01 typed; bodies open.
@@ -11,36 +13,39 @@ A row is proved iff its body is a proof term `X_proved ...` from the proof modul
 Lengths are in `ℕ∞` (`minLen`, Defs/Automaton.lean): `A.rt ≤ N` holds only for a synchronizing automaton.
 Binary automata: letters `a b : S` with `a ≠ b` and every letter `a` or `b`.
 -/
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Tier
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Binary
-import CernyQE.Defs.Examples
-import CernyQE.Proofs.Rows2
-import CernyQE.Proofs.Sec3Levels
-import CernyQE.Proofs.Sec51
-import CernyQE.Proofs.Stationary
-import CernyQE.Proofs.Examples1
-import CernyQE.Proofs.Examples2
-import CernyQE.Proofs.Thm31
-import CernyQE.Proofs.Census
-import CernyQE.Proofs.PrintedCensus
-import CernyQE.Proofs.BinaryBase
-import CernyQE.Proofs.Census514
-import CernyQE.Proofs.MethNonint
-import CernyQE.Proofs.Fig3
-import CernyQE.Proofs.Rem34L
-import CernyQE.Proofs.MergingRemark
-import CernyQE.Proofs.Rem34w
-import CernyQE.Proofs.Prop514
-import CernyQE.Proofs.PrintedLevels
-import CernyQE.Proofs.PrintedCosts
-import CernyQE.Proofs.Prop513
-import CernyQE.Proofs.Props511
-import CernyQE.Proofs.Rows4
-import CernyQE.Proofs.Rows5x
-import CernyQE.Proofs.Sec5x
-import CernyQE.Proofs.Thm59
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Tier
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Binary
+public import CernyQE.Defs.Examples
+public import CernyQE.Proofs.Rows2
+public import CernyQE.Proofs.Sec3Levels
+public import CernyQE.Proofs.Sec51
+public import CernyQE.Proofs.Stationary
+public import CernyQE.Proofs.Examples1
+public import CernyQE.Proofs.Examples2
+public import CernyQE.Proofs.Thm31
+public import CernyQE.Proofs.Census
+public import CernyQE.Proofs.PrintedCensus
+public import CernyQE.Proofs.BinaryBase
+public import CernyQE.Proofs.Census514
+public import CernyQE.Proofs.MethNonint
+public import CernyQE.Proofs.Fig3
+public import CernyQE.Proofs.Rem34L
+public import CernyQE.Proofs.MergingRemark
+public import CernyQE.Proofs.Rem34w
+public import CernyQE.Proofs.Prop514
+public import CernyQE.Proofs.PrintedLevels
+public import CernyQE.Proofs.PrintedCosts
+public import CernyQE.Proofs.Prop513
+public import CernyQE.Proofs.Props511
+public import CernyQE.Proofs.Rows4
+public import CernyQE.Proofs.Rows5x
+public import CernyQE.Proofs.Sec5x
+public import CernyQE.Proofs.Thm59
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

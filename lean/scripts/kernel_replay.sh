@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # kernel_replay.sh — re-check every CernyQE declaration with Lean's kernel and the toolchain's independent checkers.
-# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.80 - 20261110: lean4lean gets large fuel budgets (LEAN4LEAN_FUEL), as in the replay of an earlier project
 ##   where, with its defaults, it stopped with "deterministic timeout" on a kernel-checked certificate.
 ## version 0.70 - 20261110: two limits: 3300 s for each olean replay run and the export, 14400 s for each export

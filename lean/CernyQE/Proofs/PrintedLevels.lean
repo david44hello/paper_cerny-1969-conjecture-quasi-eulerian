@@ -1,9 +1,14 @@
+module
+
 /-
 The noninteger levels in the second case of Proposition 5.12.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Printed
-import CernyQE.Proofs.BinaryBase
+public import CernyQE.Defs.Printed
+public import CernyQE.Proofs.BinaryBase
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

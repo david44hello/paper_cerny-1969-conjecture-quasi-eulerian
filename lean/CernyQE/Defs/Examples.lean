@@ -1,13 +1,18 @@
+module
+
 /-
 CernyQE/Defs/Examples.lean — the explicit automata of the paper: the 4-state automaton of Remark 4.4, Example 3.5,
 Example 3.6 and the 4-state automaton of Remark 4.3.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.31 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.01 - 20261105 — first.
 Paper = the paper's frozen text; a pointer "tex:N" is line N of its main source file (AUDIT_NOTES.md names the version and its SHA-256).
 Letters: `a = 0`, `b = 1` in `Fin 2`. A list `(i₀, i₁, …)` gives the images of the states `0, 1, …`.
 -/
-import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Automaton
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

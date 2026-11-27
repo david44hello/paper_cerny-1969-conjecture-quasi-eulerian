@@ -28,4 +28,4 @@ The proof takes no result of another paper and no computer check as given: the f
 proved in Lean. [AUDIT.md](AUDIT.md) gives the status of every claim, and [AUDIT_NOTES.md](AUDIT_NOTES.md) explains
 the formalization.
 
-Copyright (C) Dave Goel 2026--now. All rights reserved.
+Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.

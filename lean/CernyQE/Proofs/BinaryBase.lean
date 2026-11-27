@@ -1,14 +1,19 @@
+module
+
 /-
 CernyQE/Proofs/BinaryBase.lean — the foundations of the binary case of degree two: the weights (1/2, 1/2), the configuration of a witness, patterns, good patterns and the joint orbit lemma.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Binary
-import CernyQE.Proofs.Basic
-import CernyQE.Proofs.Sec2
-import CernyQE.Proofs.Stationary
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Binary
+public import CernyQE.Proofs.Basic
+public import CernyQE.Proofs.Sec2
+public import CernyQE.Proofs.Stationary
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

@@ -5,7 +5,7 @@ Version 0.90 — 2026-11-10. Time limits: a stopped olean replay is a FAIL; a SK
 Version 0.80 — 2026-11-10. Part (a) coverage: the stand-in leanchecker names what it replays (--verbose), as the tool.
 Version 0.70 — 2026-11-10. Part (a): a parent module that declares constants is one leanchecker run (stand-in tools).
 Version 0.60 — 2026-11-10. The split runs (--only-olean, --only-checker N): argument parsing, selection, recorded words.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 Lightweight fixtures; no Lean or checker processes (the expensive steps are replaced by stand-ins).
 The fixture library name is read from the LIB_NAME line of kernel_replay.sh.
 Usage: test_kernel_replay.py --test

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # lean_run.sh — run ONE Lean/lake command of this project under the shared compile lock and the machine's priority gate.
-# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+# Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 # Version 0.40 (2026-11-05): this project (example names); no change of behaviour.
 # Version 0.30 (2026-11-04): the explicit value `none` for LEAN_RUN_LOCK / LEAN_RUN_GATE runs without a lock / gate
 #   (a reader's machine has neither, and flock is Linux-only); unset is still a loud error.

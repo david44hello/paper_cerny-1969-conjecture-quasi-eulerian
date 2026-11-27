@@ -2,7 +2,7 @@
 """final_gate.py — where the placeholder may stand in Statements.lean, and (at the freeze) which rows may stay open.
 Version 0.20, 2026-11-05: this project; no change of behaviour.
 Version 0.10, 2026-11-04: first; adapted from an earlier project's freeze gate (same placement rule; a work mode added).
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 
 1. Placement (both modes): in Statements.lean every occurrence of the placeholder word is the WHOLE body
    (`:= by <word>` or `:= <word>`) of a row. Every other Lean file is scanned by check.sh, which allows it nowhere.

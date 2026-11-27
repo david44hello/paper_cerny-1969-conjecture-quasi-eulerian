@@ -1,14 +1,19 @@
+module
+
 /-
 CernyQE/Proofs/Sec4.lean — Section 4: quasi-Eulerian automata of degree one (Theorem 4.1, Remark 4.3).
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Proofs.Rows2
-import CernyQE.Proofs.Sec3Levels
-import CernyQE.Proofs.Stationary
-import CernyQE.Proofs.Sec51
-import CernyQE.Proofs.Thm31
-import CernyQE.Proofs.CernyLower
+public import Mathlib
+public import CernyQE.Proofs.Rows2
+public import CernyQE.Proofs.Sec3Levels
+public import CernyQE.Proofs.Stationary
+public import CernyQE.Proofs.Sec51
+public import CernyQE.Proofs.Thm31
+public import CernyQE.Proofs.CernyLower
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

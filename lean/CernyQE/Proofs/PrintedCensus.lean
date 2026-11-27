@@ -1,9 +1,14 @@
+module
+
 /-
 Table 2 and the counts in the proof of Lemma 5.8.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Printed
-import CernyQE.Proofs.Census
+public import CernyQE.Defs.Printed
+public import CernyQE.Proofs.Census
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

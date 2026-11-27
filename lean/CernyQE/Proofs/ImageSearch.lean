@@ -1,10 +1,15 @@
+module
+
 /-
 CernyQE/Proofs/ImageSearch.lean — a verified image-set search for reset words, and the soundness of the census checks.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Defs.Automaton
-import CernyQE.Proofs.Census514.Search
-import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Proofs.Census514.Search
+public import Mathlib
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 /-!
 Part 1 (any automaton): `imgs A k` is the set of images `Q.w` of the words `w` of length at most `k`; it is computed by

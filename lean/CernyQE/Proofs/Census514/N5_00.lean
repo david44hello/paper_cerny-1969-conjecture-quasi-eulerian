@@ -1,8 +1,13 @@
+module
+
 /-
 CernyQE/Proofs/Census514/N5_00.lean — kernel check of the census of Proposition 5.14 at n = 5, all nine configurations.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import CernyQE.Proofs.Census514.Search
+public import CernyQE.Proofs.Census514.Search
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 namespace Census514

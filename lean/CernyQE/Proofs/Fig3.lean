@@ -1,11 +1,16 @@
+module
+
 /-
 Proofs/Fig3.lean — Figure 3: the chain of preimages of the Cerny automaton C_4.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.01 - 20261105 — first.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Proofs.Basic
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Proofs.Basic
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

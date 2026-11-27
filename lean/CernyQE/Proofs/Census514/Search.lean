@@ -1,6 +1,8 @@
+module
+
 /-
 CernyQE/Proofs/Census514/Search.lean — the computable search behind the census of Proposition 5.14 (Lean core only).
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
 
 /-!
@@ -12,6 +14,9 @@ the automaton is not synchronizing). Only the two checks `isResetB` and `nonSync
 in `ImageSearch.lean`); the searches themselves need no proof. `allSeq` runs over all edge assignments with
 prescribed in-degrees. Everything uses structural recursion on `Nat` and lists, so the kernel evaluates it quickly.
 -/
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 namespace Census514

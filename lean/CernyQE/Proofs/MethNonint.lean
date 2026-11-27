@@ -1,14 +1,19 @@
+module
+
 /-
 Proofs/MethNonint.lean — the Method's two step facts for the case t > 2 not an integer (tex:199-200).
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.11 - 20261105 — + the chained form (the set does not shrink before the move back).
 ## version 0.01 - 20261105 — first.
 -/
-import Mathlib
-import CernyQE.Defs.Automaton
-import CernyQE.Defs.Witness
-import CernyQE.Defs.Binary
-import CernyQE.Proofs.Sec3Levels
+public import Mathlib
+public import CernyQE.Defs.Automaton
+public import CernyQE.Defs.Witness
+public import CernyQE.Defs.Binary
+public import CernyQE.Proofs.Sec3Levels
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 

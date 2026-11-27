@@ -1,15 +1,20 @@
+module
+
 /-
 CernyQE/Defs/Binary.lean — binary automata of degree two (Section 5.4): configurations and their renamings, the
 matrix Z, the vector y and the class t of a configuration (Lemmas 5.7-5.8, Table 1), the configuration of a witness,
 patterns, good and aligned patterns.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 ## version 0.31 - 20261118 — source references use the paper metadata recorded in the audit notes and claim map.
 ## version 0.01 - 20261105 — first.
 Paper = the paper's frozen text; a pointer "tex:N" is line N of its main source file (AUDIT_NOTES.md names the version and its SHA-256).
 A configuration lives on codes: a target `x_i.c ∈ {x₁, x₂, s}` is coded `0 = x₁`, `1 = x₂`, `2 = s`; letters are coded
 `0 = a`, `1 = b`; exceptional states `0 = x₁`, `1 = x₂`. Its numbers are rationals, so finite facts are kernel-checked.
 -/
-import CernyQE.Defs.Witness
+public import CernyQE.Defs.Witness
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 
@@ -21,7 +26,21 @@ structure Config where
   x2b : Fin 3
   nu1 : ℕ
   nu2 : ℕ
-  deriving DecidableEq, Repr
+  deriving Repr
+
+@[ext]
+theorem Config.ext {c₁ c₂ : Config}
+    (h1 : c₁.x1a = c₂.x1a) (h2 : c₁.x1b = c₂.x1b) (h3 : c₁.x2a = c₂.x2a)
+    (h4 : c₁.x2b = c₂.x2b) (h5 : c₁.nu1 = c₂.nu1) (h6 : c₁.nu2 = c₂.nu2) : c₁ = c₂ := by
+  cases c₁; cases c₂; simp only at h1 h2 h3 h4 h5 h6
+  subst h1; subst h2; subst h3; subst h4; subst h5; subst h6; rfl
+
+instance : DecidableEq Config := fun c₁ c₂ =>
+  decidable_of_iff
+    (c₁.x1a = c₂.x1a ∧ c₁.x1b = c₂.x1b ∧ c₁.x2a = c₂.x2a ∧
+     c₁.x2b = c₂.x2b ∧ c₁.nu1 = c₂.nu1 ∧ c₁.nu2 = c₂.nu2)
+    ⟨fun ⟨h1, h2, h3, h4, h5, h6⟩ => Config.ext h1 h2 h3 h4 h5 h6,
+     fun h => h ▸ ⟨rfl, rfl, rfl, rfl, rfl, rfl⟩⟩
 
 namespace Config
 
@@ -50,7 +69,8 @@ def t (cf : Config) : Fin 2 → ℚ :=
 /-- A configuration counted in Lemma 5.8: `det (I - Z) ≠ 0` and `t₁, t₂ > 0` (tex:717). -/
 def Valid (cf : Config) : Prop := cf.det ≠ 0 ∧ 0 < cf.t 0 ∧ 0 < cf.t 1
 
-instance (cf : Config) : Decidable cf.Valid := by unfold Valid; infer_instance
+instance instDecidableValid (cf : Config) : Decidable cf.Valid :=
+  inferInstanceAs (Decidable (cf.det ≠ 0 ∧ 0 < cf.t 0 ∧ 0 < cf.t 1))
 
 /-- The class `{t₁, t₂}`, written as the sorted pair (tex:95). -/
 def cls (cf : Config) : ℚ × ℚ := (min (cf.t 0) (cf.t 1), max (cf.t 0) (cf.t 1))
@@ -76,7 +96,10 @@ def IsBlock (cf : Config) : Prop :=
   (cf.x1a = cf.x2a ∨ ({cf.x1a, cf.x2a} : Finset (Fin 3)) = {0, 1}) ∧
   (cf.x1b = cf.x2b ∨ ({cf.x1b, cf.x2b} : Finset (Fin 3)) = {0, 1})
 
-instance (cf : Config) : Decidable cf.IsBlock := by unfold IsBlock; infer_instance
+instance instDecidableIsBlock (cf : Config) : Decidable cf.IsBlock :=
+  inferInstanceAs (Decidable
+    ((cf.x1a = cf.x2a ∨ ({cf.x1a, cf.x2a} : Finset (Fin 3)) = {0, 1}) ∧
+     (cf.x1b = cf.x2b ∨ ({cf.x1b, cf.x2b} : Finset (Fin 3)) = {0, 1})))
 
 end Config
 

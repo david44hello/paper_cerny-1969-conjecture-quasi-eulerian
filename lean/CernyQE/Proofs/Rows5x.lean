@@ -1,10 +1,15 @@
+module
+
 /-
 CernyQE/Proofs/Rows5x.lean — Theorem 5.1, Remark 5.4 (d ≤ 2) and Proposition 5.6, with Theorem 4.1 supplied.
-Author: Dave Goel. Copyright (C) Dave Goel 2026--now. All rights reserved.
+Author: Dave Goel. Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
-import CernyQE.Proofs.Sec5x
-import CernyQE.Proofs.Rows4
+public import Mathlib
+public import CernyQE.Proofs.Sec5x
+public import CernyQE.Proofs.Rows4
+
+@[expose] public section
+set_option backward.proofsInPublic true
 
 namespace CernyQE
 
