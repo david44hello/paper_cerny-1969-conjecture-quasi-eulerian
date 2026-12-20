@@ -24,3 +24,15 @@ We prove that every synchronizing quasi-Eulerian automaton of degree one has a r
 
 - **Manuscript (`paper/`):** Copyright (C) Dave Goel 2026. All rights reserved.
 - **Lean 4 formalization and supporting repository code on `main`:** Copyright (C) Dave Goel 2026. Licensed under Apache-2.0 (see repository [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
+
+<!-- TIMESTAMP_PROOFS_START -->
+## Cryptographic Timestamp Proofs
+
+Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
+
+- **`v4.52`** — [`timestamps/v4.52/TIMESTAMP_PROOF.md`](timestamps/v4.52/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v4.52/SHA256SUMS.txt`](timestamps/v4.52/SHA256SUMS.txt) (77 files: PDF, source archive, lean/, supplemental files) | RFC 3161 (DigiCert): `2026-12-20 23:41:54 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-20 23:41 UTC`)
+
+Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
+
+*Verify independently:* drag any `.ots` file together with its certified file onto [opentimestamps.org](https://opentimestamps.org), or verify any `.tsr` file with `openssl ts -verify`.
+<!-- TIMESTAMP_PROOFS_END -->
