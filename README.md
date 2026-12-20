@@ -1,10 +1,26 @@
 # The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one
 
-The paper: https://doi.org/10.5281/zenodo.23956693
+**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
 
-What is in this repository:
+## Overview
 
-- [lean/](lean/) - the Lean 4 proof of the paper's results. It takes no result of another paper and no computer check as given. Its README says how to verify it.
-- [programs/](programs/) - a program, quasi_eulerian_checks.py, and its output: checks of finite facts stated in the paper. Click it to see what it checks and how to run it.
+We prove that every synchronizing quasi-Eulerian automaton of degree one has a reset word of length at most (n - 1)^2 (attained by the Černý automata), establish the same bound for every synchronizing automaton whose transition matrix, for some positive letter weights summing to one, has a positive stationary vector constant off one state, and prove the bound for synchronizing degree-two quasi-Eulerian automata that are not strongly connected, have a congruence block of exceptional states, or belong to 46 of the 49 binary strongly connected configurations (covering 12 of 14 classes). These results are verified in Lean.
 
-Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+## Lean 4 Verification & Palomar Registration
+
+- **Lean 4 formalization (`v4.50`):** [`lean/`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/lean) — 167 declarations verified in Lean 4 using only Lean's three standard axioms, checked with `lake comparator` using `nanoda` 0.4.32.
+- **Palomar registration (`v4.51`, nine selected statements):** [PALOMAR-2026-11-29-000015 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000015&version=1) — covers nine selected statements on [`v4.51/lean`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.51/lean) (Theorems 3.1, 4.1 [including attainment], 5.1, and 5.9, both bounds of Proposition 5.6, and the counts of 46 out of 49 configurations and 12 out of 14 classes). The finite cases of Proposition 5.14 are proved directly in Lean.
+- **Supporting verification programs:** [`programs/`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/programs) (supplies no Lean proof premise).
+
+## Preprint & Timestamp Proofs
+
+- **Preprint (`v4.52`, 21 pages):** [`paper/quasi_eulerian_cerny_v4.52.pdf`](paper/quasi_eulerian_cerny_v4.52.pdf) · LaTeX source [`paper/quasi_eulerian_cerny_v4.52.tex`](paper/quasi_eulerian_cerny_v4.52.tex) (with figure/table helper files in `paper/`)
+- **Zenodo (latest version):** https://doi.org/10.5281/zenodo.23609639
+- **Zenodo (`v4.52`):** https://doi.org/10.5281/zenodo.25466080
+- **Timestamp proofs:** [https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/main/timestamps](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/main/timestamps)
+- **Checksums:** [`SHA256SUMS`](SHA256SUMS) — SHA-256 checksums of all release files on this commit.
+
+## Rights
+
+- **Manuscript (`paper/`):** Copyright (C) Dave Goel 2026. All rights reserved.
+- **Lean 4 formalization and supporting repository code on `main`:** Copyright (C) Dave Goel 2026. Licensed under Apache-2.0 (see repository [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
