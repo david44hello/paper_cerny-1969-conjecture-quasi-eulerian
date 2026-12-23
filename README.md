@@ -4,21 +4,21 @@
 
 ## Overview
 
-We prove that every synchronizing quasi-Eulerian automaton of degree one has a reset word of length at most (n - 1)^2 (attained by the Černý automata), establish the same bound for every synchronizing automaton whose transition matrix, for some positive letter weights summing to one, has a positive stationary vector constant off one state, and prove the bound for synchronizing degree-two quasi-Eulerian automata that are not strongly connected, have a congruence block of exceptional states, or belong to 46 of the 49 binary strongly connected configurations (covering 12 of 14 classes). These results are verified in Lean.
+We prove that every synchronizing quasi-Eulerian automaton of degree one has a reset word of length at most (n - 1)^2 (attained by the Černý automata), establish the same bound for every synchronizing automaton whose transition matrix, for some positive letter weights summing to one, has a positive stationary vector constant off one state, and prove the bound for synchronizing degree-two quasi-Eulerian automata that are not strongly connected, have a congruence block of exceptional states, or belong to 46 of the 49 binary strongly connected configurations (covering 12 of 14 classes).
 
-## Lean 4 Verification & Palomar Registration
+## Lean 4 Verification
 
-- **Lean 4 formalization (`v4.50`):** [`lean/`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/lean) — 167 declarations verified in Lean 4 using only Lean's three standard axioms, checked with `lake comparator` using `nanoda` 0.4.32.
-- **Palomar registration (`v4.51`, nine selected statements):** [PALOMAR-2026-11-29-000015 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000015&version=1) — covers nine selected statements on [`v4.51/lean`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.51/lean) (Theorems 3.1, 4.1 [including attainment], 5.1, and 5.9, both bounds of Proposition 5.6, and the counts of 46 out of 49 configurations and 12 out of 14 classes). The finite cases of Proposition 5.14 are proved directly in Lean.
-- **Supporting verification programs:** [`programs/`](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/programs) (supplies no Lean proof premise).
+Lean 4 source: https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-11-29-000015` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000015&version=1 registers 9 selected statements, covering Theorems 3.1, 4.1 including attainment, 5.1, and 5.9, both bounds of Proposition 5.6, and the counts of 46 out of 49 configurations and 12 out of 14 classes, on tag https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.51/lean ). All 167 checked statements (Theorems 3.1, 4.1 including attainment, 5.1, and 5.9, Propositions 5.6 and 5.14 with all finite cases proved directly in Lean, and the supporting propositions, corollary, lemmas, examples, and in-text claims of Sections 1–5) are proved unconditionally using only Lean's three standard axioms (the open questions in Section 6 lie outside this formalization).
 
 ## Preprint & Timestamp Proofs
 
-- **Preprint (`v4.52`, 21 pages):** [`paper/quasi_eulerian_cerny_v4.52.pdf`](paper/quasi_eulerian_cerny_v4.52.pdf) · LaTeX source [`paper/quasi_eulerian_cerny_v4.52.tex`](paper/quasi_eulerian_cerny_v4.52.tex) (with figure/table helper files in `paper/`)
-- **Zenodo (latest version):** https://doi.org/10.5281/zenodo.23609639
-- **Zenodo (`v4.52`):** https://doi.org/10.5281/zenodo.25466080
-- **Timestamp proofs:** [https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/main/timestamps](https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/main/timestamps)
-- **Checksums:** [`SHA256SUMS`](SHA256SUMS) — SHA-256 checksums of all release files on this commit.
+- **Preprint (v5, 21 pages):** [`paper/quasi_eulerian_cerny_v5.pdf`](paper/quasi_eulerian_cerny_v5.pdf) · LaTeX source [`paper/quasi_eulerian_cerny_v5.tex`](paper/quasi_eulerian_cerny_v5.tex)
+- **Permanent record:** https://mathpreprints.org/CWSMR.CAPNH
+- **Hexagon Math:** https://hexagonmath.org/2611.00635
+- **Zenodo (all versions):** https://doi.org/10.5281/zenodo.23609639
+- **Zenodo (v5):** https://doi.org/10.5281/zenodo.25551198
+- **Timestamp proofs:** https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/main/timestamps
+- **Checksums:** [`SHA256SUMS`](SHA256SUMS)
 
 ## Rights
 
