@@ -31,6 +31,7 @@ Lean 4 source: https://github.com/david44hello/paper_cerny-1969-conjecture-quasi
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
 - **`v4.52`** — [`timestamps/v4.52/TIMESTAMP_PROOF.md`](timestamps/v4.52/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v4.52/SHA256SUMS.txt`](timestamps/v4.52/SHA256SUMS.txt) (77 files: PDF, source archive, lean/, supplemental files) | RFC 3161 (DigiCert): `2026-12-20 23:41:54 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980993** (`2026-12-20 23:48:41 UTC`)
+- **`v5`** — [`timestamps/v5/TIMESTAMP_PROOF.md`](timestamps/v5/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v5/SHA256SUMS.txt`](timestamps/v5/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-23 04:10:59 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-23 04:11 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
