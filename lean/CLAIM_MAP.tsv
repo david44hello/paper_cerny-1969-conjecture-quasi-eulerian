@@ -165,7 +165,7 @@ prop56_steps	666-676	STEP	partition into X and singletons is a congruence; quoti
 sec54_small	682-683	TEXT	for n <= 3 every synchronizing automaton has rt <= (n^3-n)/6 <= (n-1)^2	ROW sec54_small_n (every alphabet; proved, no axiom: pair merging by the orbit lemma)
 lem_5_7	685-692	NUM	binary degree two: (a) (1/2,1/2) admissible; (b) exactly two boundary edges; t depends only on the configuration; Z_ij = |{c: x_i.c = x_j}|/2, y_i = nu_i/2	ROW lem_5_7_a, lem_5_7_b
 sec54_405	712-714	TEXT	3^4*5 = 405 choices (nu1+nu2 <= 2, (nu1,nu2) != (0,0) since otherwise E closed and not SC)	ROW sec54_405, sec54_nu_ne_00
-lem_5_7_edge_count	700-705	STEP	The ordinary states number n−3. Counting edges with N targets of type (k,0) gives (n−3−N)+Nk+2 = n−1+N(k−1) ≥ n+1 when N≥1 and k≥3.	ROW lem_5_7_edge_count
+lem_5_7_edge_count	700-705	STEP	The ordinary states number n−3. For N targets of type (k,0), this count assumes the paper's deduction that every other ordinary target receives exactly one c-edge (hsmall). The count gives (n−3−N)+Nk+2 = n−1+N(k−1) ≥ n+1 when N≥1 and k≥3.	ROW lem_5_7_edge_count
 lem_5_8	716-719	NUM	179 of 405 have det(I-Z) != 0 and t1,t2 > 0; 49 up to renaming; classes exactly the 14 of Table 1	ROW lem_5_8 (kernel decide)
 lem58_formula	proof_classes.tex:4-9	STEP	G is the target-count matrix, G=2Z; Delta=det(2I-G)=4 det(I-Z). Its nonnegativity and zeros, the two rational coordinate formulas for t, and the two positivity tests.	ROW lem_5_8_determinants, lem_5_8_delta
 lem58_counts	proof_classes.tex:8-10	STEP	81 target choices, 26 closed, 55 nonsingular. Each positive cross-entry occurs 31 times among the 55. The five pairs contribute 55,31,31,31,31; total 179.	ROW lem_5_8_target_counts

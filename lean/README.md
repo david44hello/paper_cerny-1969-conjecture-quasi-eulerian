@@ -1,7 +1,7 @@
 <!-- LIVE-LINKS-START -->
 **Checked by three separate proof checkers: Lean 4, nanoda and con-ron. Statements compared with Comparator. Registered on Palomar: [PALOMAR-2026-11-29-000015](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000015&version=1).**
 
-All main theorems of the paper are proved using only Lean's three standard axioms, with no external results assumed.
+All main theorems of the paper are proved using only Lean's three standard axioms, with no external results assumed. In the separate count for Lemma 5.7(a), Lean takes as given the paper’s deduction that each remaining ordinary target receives exactly one edge labelled c. The Lean proof of Lemma 5.7(a) itself uses only a lower bound and proves it independently.
 
 | Check | What it tells the reader | Result |
 |---|---|---|
